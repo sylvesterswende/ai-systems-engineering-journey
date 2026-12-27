@@ -1,0 +1,1 @@
+Day 1 environment verified on WSL2 Ubuntu
