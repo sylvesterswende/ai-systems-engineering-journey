@@ -1,0 +1,6 @@
+1. hpsylvester
+2. 6.18.58.1-microsoft-standard-WSL2
+3. git version 2.53.0
+4. Python 3.14.4
+Mem:           3.8Gi       927Mi       2.3Gi       4.1Mi       766Mi       2.9Gi
+Swap:          8.0Gi          0B       8.0Gi
